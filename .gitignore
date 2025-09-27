@@ -1,0 +1,6 @@
+venv/
+.env
+playwright-data/
+flipkart_session/
+*test.py
+.DS_Store
